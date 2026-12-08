@@ -1,0 +1,17 @@
+{
+  "client_id": "https://layerverse.github.io/cyan-mcp-client/client-metadata.json",
+  "client_name": "Cyan (Muse)",
+  "client_uri": "https://space.layerverse.workers.dev",
+  "redirect_uris": [
+    "https://agent.meta.ai/api/hatch/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "items:read items:write items:delete schemas:read properties:read spaces:read spaces:write offline_access"
+}
